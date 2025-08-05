@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    <head>
+        <meta charset="UTF-8">
+        <title> Primeiro Programa! </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="principal">
+            <h1> Barbearia Style </h1>
+            <img id="banner" src="banner.jpg">
+            <p> Na barbearia Style, cada corte e uma obra de arte. Cortes modernos e classicos, barba feita com precisao, ambiente confortavel e profissional
+            na nossa barbearia, a gente cuida do seu visual para voce arrasar em qualquer ocasiao, mais que uma barbearia, uma expriencia ! </p>
+        </div>
+
+
+        <div class="beneficios">
+            <h3 class= "titulo-centralizado">Benefícios</h3>
+            <ul>
+                <li class= "itens"> Atendimento aos Clientes</li>
+                <li class="itens"> Espaço Diferenciado</li>
+                <li class="itens"> Profissionais Qualificados</li>
+                <li class="itens"> Ótima Localização</li>
+            </ul>
+            <img id="beneficios" src="beneficios.jpg">
+        </div>
+
+        <div class="agendamento">
+            <h2 class="titulo-centralizado">Agende seu horario,</h2>
+            <form id="form-agendamento">
+
+                <label for="data">Selecione a data</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="hora">Selecione a hora</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <button type="submit" id="agendar">Agendar</button>
+            </form>
+            <p id="mensagem-sucesso" style="display: none;">Horário agendado com sucesso </p>
+        </div>
+        <script src="script.js"></script>
+    </body>
+ </html>
+           
